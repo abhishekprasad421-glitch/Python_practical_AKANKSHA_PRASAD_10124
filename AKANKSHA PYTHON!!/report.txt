@@ -1,0 +1,13 @@
+SERVER LOG ANALYSIS REPORT
+==========================
+Total Lines: 20
+INFO: 9
+WARNING: 5
+ERROR: 6
+
+Top 5 Frequent Words:
+INFO: 9
+ERROR: 6
+WARNING: 5
+Server: 2
+usage: 2
